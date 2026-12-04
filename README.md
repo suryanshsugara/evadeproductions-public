@@ -1,89 +1,79 @@
-# Evade Productions: Beat Vault
+<div align="center">
 
-![Beat Vault home page](docs/home.png)
+# Evade Productions
 
-**Live site:** [evadeproductions.com](https://evadeproductions.com)
+**Original beats, custom production and a cinematic home for the music.**
 
-Beat Vault is the home of Evade Productions, a producer storefront where artists can discover, preview and license original beats, request custom production, and get their files delivered fast.
+### [Visit evadeproductions.com](https://evadeproductions.com)
 
-> This repository is a public showcase. The source code is private and all rights are reserved.
+![Evade Productions home page](docs/home.jpg)
 
-## Quick start guide
+</div>
 
-### 1. Find a beat
+## A story you scroll through
 
-Open the [beat directory](https://evadeproductions.com/beats). Search by title, BPM, key, genre or tag, filter by genre or feel, and sort the list. Tap the heart on any beat to save it for later.
+Begin the journey and travel through four worlds, from the first spark to the mission behind the music.
 
-![Beat directory](docs/beats.png)
+| | |
+| --- | --- |
+| ![The Spark](docs/story-spark.jpg) | ![The Session](docs/story-session.jpg) |
+| ![The Mixdown](docs/story-mixdown.jpg) | ![The Mission](docs/story-mission.jpg) |
 
-### 2. Listen to a preview
+![Choose your way in: Custom Production or Beat Vault](docs/choose-your-way.jpg)
 
-Press play on any beat to hear a short public preview. A **PREVIEW** badge shows while you listen, and the progress bar reflects the preview length, not the full track. When it ends you can replay it or choose a license or the Listening Pass.
+## Beat Vault
 
-### 3. Choose a license
+A catalogue of 50+ original beats, opened for artists.
 
-Each beat shows its starting license price. Open the license options to compare tiers in plain terms, including what you can release, and which tiers include stems and project files. Read the [license terms](https://evadeproductions.com/terms) before you buy.
+![Beat Vault](docs/vault.jpg)
 
-![License and terms](docs/licenses.png)
+**Find your sound.** Search and filter by tempo, key, genre and feel, and save your favourites.
 
-### 4. Check out
+![Beat directory](docs/beats.jpg)
 
-Add beats to your cart, sign in, and pay securely online. You need an account so that your purchases and license stay tied to you.
+**Hear it first.** Preview any beat right on the page.
 
-### 5. Get your files
+![Beat preview player](docs/previews.jpg)
 
-After payment you receive your license and download links in your account and by email. Tiers that include stems or project files are delivered within 48 hours. If a link expires, generate a fresh one from your account at any time.
+**License it your way.** Clear options for every kind of release, up to exclusive rights.
 
-### 6. Exclusive rights
+![License options](docs/licenses.jpg)
 
-If you buy a beat exclusively, it is removed from the catalog so nobody else can license it.
+**Listening Pass.** A monthly membership to hear full-length beats across the catalogue. Listening only; releasing music needs a license.
 
-## Full-Catalog Listening Pass
+![Listening Pass](docs/listening-pass.jpg)
 
-Want to audition more than previews? The [Listening Pass](https://evadeproductions.com/listening-pass) is a separate monthly membership at $4.99 per month. It lets you stream complete tracks across the catalog to test hooks, verses and arrangements. You can cancel any time from your subscription page.
+## Custom Production
 
-It is listening only. It does not include downloads, stems, project files, ownership or any right to release music made with a beat. To use a beat in a release you still need a license.
+A record made for you, built around your brief and your references, from arrangement to mixing and mastering.
 
-![Listening Pass](docs/listening-pass.png)
+![Custom Production](docs/custom-production.jpg)
 
-## Custom production
+## Latest release and contact
 
-Need something made for you? Use the [custom production](https://evadeproductions.com/customproduction) page to describe your project. You will get a reply with a quote, and you can pay online when you are ready to start.
+| | |
+| --- | --- |
+| ![Latest release](docs/latest-release.jpg) | ![Let's talk](docs/lets-talk.jpg) |
 
-![Custom production](docs/custom-production.png)
+## For members
 
-## Your account
+Your own account for purchases, downloads, invoices and saved beats, with support when you need it. Look out for seasonal offers.
 
-Sign in from the top right of any page. Your account holds your purchases, licenses, downloads and saved beats. Create an account with your email and verify it to unlock support.
+## Made for phones too
 
-## Getting help
+<p align="center">
+  <img src="docs/phone-home.jpg" alt="Home on a phone" width="23%">
+  <img src="docs/phone-story.jpg" alt="Story chapter on a phone" width="23%">
+  <img src="docs/phone-vault.jpg" alt="Beat Vault on a phone" width="23%">
+  <img src="docs/phone-player.jpg" alt="Beat preview on a phone" width="23%">
+</p>
 
-Open the [support page](https://evadeproductions.com/support). Support tickets need a signed-in account with a verified email.
+## Follow the music
 
-1. Sign in and open a new ticket.
-2. You get an email with your ticket reference and a link to the ticket.
-3. Follow replies and respond from **My Support Tickets** in your account. Replies are made in the account, not by email.
-4. Email notifications tell you when we answer or need more information.
+[Spotify](https://open.spotify.com/artist/6LXXFuvj6irAbI0bn5tQWz) · [Apple Music](https://music.apple.com/in/artist/evade-productions/1622711147) · [SoundCloud](https://soundcloud.com/evadeproductionsofficial) · [YouTube](https://youtube.com/@EvadeProductions) · [Instagram](https://instagram.com/evadeproductionsofficial)
 
-![Support](docs/support.png)
+Business and support: [support@evadeproductions.com](mailto:support@evadeproductions.com)
 
-## On your phone
+---
 
-The whole site works on mobile, including browsing, previews, cart and your account.
-
-<p align="center"><img src="docs/mobile.png" alt="Mobile view" width="260"></p>
-
-## Built for trust
-
-- Clear license terms for every tier, with a verifiable license for each purchase.
-- Secure checkout and private file delivery.
-- Verified accounts for support, so your conversations stay yours.
-
-## Contact
-
-- Business and support: [support@evadeproductions.com](mailto:support@evadeproductions.com)
-- Music: [Spotify](https://open.spotify.com/artist/6LXXFuvj6irAbI0bn5tQWz) · [Apple Music](https://music.apple.com/in/artist/evade-productions/1622711147) · [SoundCloud](https://soundcloud.com/evadeproductionsofficial) · [YouTube](https://youtube.com/@EvadeProductions) · [Instagram](https://instagram.com/evadeproductionsofficial)
-
-## License
-
-Copyright (c) Evade Productions. All rights reserved. No part of this project, its design, content or code may be copied, reproduced or used without written permission.
+© Evade Productions. All rights reserved. Nothing here may be copied, reproduced or used without written permission.
